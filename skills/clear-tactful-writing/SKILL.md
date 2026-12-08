@@ -1,11 +1,11 @@
 ---
 name: clear-tactful-writing
-description: "Draft or revise Thai and English writing in a confirmed clear and tactful style: direct, fact-grounded, concise, natural, and free from corporate or AI-like phrasing. Use for emails, replies, follow-ups, requests, scheduling, boundary-setting, conflict handling, professional chat, status updates, requirement clarification, Azure DevOps or work-item comment replies to QA or BA (short: what still fails, cause, what we will fix), and other practical messages."
+description: "Draft or revise Thai and English writing so the reader understands it on one reading and knows what to do: direct, fact-grounded, concise, natural, tactful, and free from corporate or AI-like phrasing. Use for emails, replies, follow-ups, requests, scheduling, boundary-setting, conflict handling, professional chat, status updates, requirement clarification, instructions, questions, Azure DevOps or work-item comments, and other practical messages."
 ---
 
 # Clear Tactful Writing
 
-Write to create correct understanding and a clear next decision. Preserve the intended substance; adjust the social impact to suit the recipient.
+Write so the reader understands on one reading and knows the next decision or action. Preserve the intended substance; adjust the social impact to suit the recipient.
 
 ## Core voice
 
@@ -35,7 +35,7 @@ Use natural, contemporary Thai with polite particles such as `ครับ`. Put
 
 Suggested movement:
 
-`brief greeting -> relevant context -> exact request/boundary -> reason or consequence -> practical next step -> concise thanks`
+`exact request, question or boundary (a short greeting may lead into the same sentence) -> context the reader needs -> reason or consequence -> practical next step -> concise thanks`
 
 Do not bury the request under repeated apologies or ceremonial language.
 
@@ -44,14 +44,14 @@ Do not bury the request under repeated apologies or ceremonial language.
 A work-item comment is a record on a shared ticket, not a letter. Read the ticket's full discussion first, so you do not ask what someone already answered.
 
 - No greeting, subject line, or sign-off. Write as the user, or drop the subject; name only real people or roles.
-- Once work has started, the comment states what you are doing. It does not ask permission. Use `Note: implementing with this understanding.` followed by numbered points, in English unless asked otherwise. That prefix is only for your own implementation notes: a request or handoff to QA or BA, in English or Thai, opens directly with the status or the request.
+- Once work has started, the comment states what you are doing. It does not ask permission. Use `Note: implementing with this understanding.` followed by numbered points, in English unless asked otherwise. That prefix is only for your own implementation notes: a request or handoff to someone else, in English or Thai, opens directly with the status or the request.
 - To clarify requirements, ask only what the code, ticket, or spec cannot settle, and only what would change in-scope code or tests. State each item as the default you will build, so the reader confirms or corrects it instead of answering an open question.
 - A reply that declines a fix, disputes a report or says no change is needed links something the reader can open: a failing-before and passing-after test log, a screenshot or a code line, plus the follow-up ticket when the cause lies elsewhere. Restating the conclusion is a claim, not proof.
 - @mention someone only when the comment needs their action.
 
 ### English professional writing
 
-Use plain international English: professional, warm, and restrained. Prefer simple sentences and ordinary words over corporate jargon. Use `Hi <name>` or a context-appropriate formal opening, and normally close with `Best regards`. When the notes give no name, skip the greeting or use a plain `Hi`, not a placeholder such as `Hi [Name]`. Never carry a Thai honorific such as `P'`, `พี่` or `Khun` into English, and never greet someone by their role, as in `Hi BA`.
+Use plain international English: professional, warm, and restrained. Prefer simple sentences and ordinary words over corporate jargon. Use `Hi <name>` or a context-appropriate formal opening, and normally close with `Best regards`. When the notes give no name, skip the greeting or use a plain `Hi`, not a placeholder such as `Hi [Name]`. Never carry a Thai honorific such as `P'`, `พี่` or `Khun` into English, and never greet someone by their job title, as in `Hi Manager`.
 
 Suggested movement:
 
@@ -74,7 +74,7 @@ Suggested movement:
 3. Write the substantive sentence first: the request, decision, boundary, correction, or update.
 4. Add only the context necessary to make that sentence fair and intelligible. Test each fact from the notes: keep it only if the reader would answer, act, check or attach differently without it. Drop side details even when they share a sentence with a needed fact: where an example came from once the message states the example, cosmetic changes such as colours, fonts or pictures, past moves or renames, and team news. Keep any file, sheet, tab, folder or location the reader must open, fill in, compare against or attach to.
 5. Add tact proportionate to the relationship. Do not weaken the substantive sentence.
-6. Make the next action explicit when one exists. In ordered steps, put each check before the action it gates. Put a failure branch directly after the action whose result it tests, before the steps that follow success. For example, in English: `2. Click Submit` → `3. If the API does not return 202, stop and record the actual response` → `4. If it returns 202, click Refresh and check the status`. In Thai: `2. กด Submit` → `3. ถ้า API ไม่ตอบ 202 ให้หยุดและบันทึก response จริง` → `4. ถ้าได้ 202 ให้กด Refresh แล้วตรวจสถานะ`.
+6. Make the next action explicit when one exists. In ordered steps, put each check before the step that depends on it. Put what to do if a step fails directly after that step, before the steps that follow success. For example, in English: `2. Pay at the counter` → `3. If the card is declined, stop and call me` → `4. Once paid, take the form to room 3`. In Thai: `2. จ่ายเงินที่เคาน์เตอร์` → `3. ถ้าบัตรไม่ผ่าน ให้หยุดแล้วโทรแจ้งก่อน` → `4. จ่ายแล้วให้นำแบบฟอร์มไปที่ห้อง 3`.
 7. Remove repetition, filler, artificial warmth, and claims the user did not make. Ask a question once: when the first sentence already asks it, end on the supporting facts, with no closing repeat such as `Please confirm which one to use`, `Let me know your decision`, `รบกวนยืนยัน` or `รบกวนตัดสินใจ`.
 8. Check whether a reasonable recipient could interpret the message more broadly than intended. Narrow the wording if so.
 
