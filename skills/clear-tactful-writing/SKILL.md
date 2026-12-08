@@ -44,7 +44,7 @@ Do not bury the request under repeated apologies or ceremonial language.
 A work-item comment is a record on a shared ticket, not a letter. Read the ticket's full discussion first, so you do not ask what someone already answered.
 
 - No greeting, subject line, or sign-off. Write as the user, or drop the subject; name only real people or roles.
-- Once work has started, the comment states what you are doing. It does not ask permission. Use `Note: implementing with this understanding.` followed by numbered points, in English unless asked otherwise. That prefix is only for your own implementation notes: a Thai request or handoff to QA or BA opens directly with the status or the request.
+- Once work has started, the comment states what you are doing. It does not ask permission. Use `Note: implementing with this understanding.` followed by numbered points, in English unless asked otherwise. That prefix is only for your own implementation notes: a request or handoff to QA or BA, in English or Thai, opens directly with the status or the request.
 - To clarify requirements, ask only what the code, ticket, or spec cannot settle, and only what would change in-scope code or tests. State each item as the default you will build, so the reader confirms or corrects it instead of answering an open question.
 - A reply that declines a fix, disputes a report or says no change is needed links something the reader can open: a failing-before and passing-after test log, a screenshot or a code line, plus the follow-up ticket when the cause lies elsewhere. Restating the conclusion is a claim, not proof.
 - @mention someone only when the comment needs their action.
@@ -74,8 +74,8 @@ Suggested movement:
 3. Write the substantive sentence first: the request, decision, boundary, correction, or update.
 4. Add only the context necessary to make that sentence fair and intelligible. Test each fact from the notes: keep it only if the reader would answer, act, check or attach differently without it. Drop side details even when they share a sentence with a needed fact: where an example came from once the message states the example, cosmetic changes such as colours, fonts or pictures, past moves or renames, and team news. Keep any file, sheet, tab, folder or location the reader must open, fill in, compare against or attach to.
 5. Add tact proportionate to the relationship. Do not weaken the substantive sentence.
-6. Make the next action explicit when one exists. In ordered steps, put each check before the action it gates. Put a failure branch directly after the action whose result it tests, before the steps that follow success. For example: `2. กด Submit` → `3. ถ้า API ไม่ตอบ 202 ให้หยุดและบันทึก response จริง` → `4. ถ้าได้ 202 ให้กด Refresh แล้วตรวจสถานะ`.
-7. Remove repetition, filler, artificial warmth, and claims the user did not make. Ask a question once: when the first sentence already asks it, end on the supporting facts, with no closing `รบกวนยืนยัน`, `รบกวนตัดสินใจ` or similar repeat.
+6. Make the next action explicit when one exists. In ordered steps, put each check before the action it gates. Put a failure branch directly after the action whose result it tests, before the steps that follow success. For example, in English: `2. Click Submit` → `3. If the API does not return 202, stop and record the actual response` → `4. If it returns 202, click Refresh and check the status`. In Thai: `2. กด Submit` → `3. ถ้า API ไม่ตอบ 202 ให้หยุดและบันทึก response จริง` → `4. ถ้าได้ 202 ให้กด Refresh แล้วตรวจสถานะ`.
+7. Remove repetition, filler, artificial warmth, and claims the user did not make. Ask a question once: when the first sentence already asks it, end on the supporting facts, with no closing repeat such as `Please confirm which one to use`, `Let me know your decision`, `รบกวนยืนยัน` or `รบกวนตัดสินใจ`.
 8. Check whether a reasonable recipient could interpret the message more broadly than intended. Narrow the wording if so.
 
 ## Editing an existing draft
@@ -92,7 +92,7 @@ Before returning a draft, verify:
 
 - the purpose is clear on one reading;
 - the actual request or decision is visible;
-- no fact, motive, enthusiasm, or commitment was invented; reread every promise of what someone will do next and delete any speed word such as `ทันที` that the notes do not contain;
+- no fact, motive, enthusiasm, or commitment was invented; reread every promise of what someone will do next and delete any speed word such as `right away`, `ASAP` or `ทันที` that the notes do not contain;
 - politeness does not create ambiguity;
 - directness does not sound needlessly hostile;
 - each paragraph has one job;
