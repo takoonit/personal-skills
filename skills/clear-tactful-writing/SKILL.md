@@ -51,7 +51,7 @@ A work-item comment is a record on a shared ticket, not a letter. Read the ticke
 
 ### English professional writing
 
-Use plain international English: professional, warm, and restrained. Prefer simple sentences and ordinary words over corporate jargon. Use `Hi <name>` or a context-appropriate formal opening, and normally close with `Best regards`.
+Use plain international English: professional, warm, and restrained. Prefer simple sentences and ordinary words over corporate jargon. Use `Hi <name>` or a context-appropriate formal opening, and normally close with `Best regards`. When the notes give no name, skip the greeting or use a plain `Hi`, not a placeholder such as `Hi [Name]`. Never carry a Thai honorific such as `P'`, `พี่` or `Khun` into English, and never greet someone by their role, as in `Hi BA`.
 
 Suggested movement:
 
@@ -70,7 +70,7 @@ Suggested movement:
 ## Drafting workflow
 
 1. Identify the recipient, relationship, purpose, desired outcome, and risk of misinterpretation.
-2. Separate confirmed facts from assumptions. Ask only if a missing fact materially changes the message; otherwise use a neutral placeholder or omit it.
+2. Separate confirmed facts from assumptions. Ask only if a missing fact materially changes the message; otherwise omit it. Use a neutral placeholder only for a fact the message cannot work without, never for a name in a greeting.
 3. Write the substantive sentence first: the request, decision, boundary, correction, or update.
 4. Add only the context necessary to make that sentence fair and intelligible. Test each fact from the notes: keep it only if the reader would answer, act, check or attach differently without it. Drop side details even when they share a sentence with a needed fact: where an example came from once the message states the example, cosmetic changes such as colours, fonts or pictures, past moves or renames, and team news. Keep any file, sheet, tab, folder or location the reader must open, fill in, compare against or attach to.
 5. Add tact proportionate to the relationship. Do not weaken the substantive sentence.
@@ -98,6 +98,7 @@ Before returning a draft, verify:
 - each paragraph has one job;
 - Thai sounds natural rather than ceremonial;
 - English sounds clean rather than corporate;
-- the ending gives an appropriate next step or closes cleanly.
+- the ending gives an appropriate next step or closes cleanly;
+- a message meant to be sent as-is has no bracketed placeholder such as `[Name]` or `[date]`.
 
 Return one polished draft by default. Explain choices or provide variants only when requested or when a meaningful strategic trade-off exists.
