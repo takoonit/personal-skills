@@ -16,6 +16,7 @@ Run inside the [chain](../work-item-delivery/SKILL.md). The runtime card `docs/p
 
 ## Rules
 
+- When the change is about rejection or error messaging, prove that rejection path failing then passing; happy-path greens alone are not enough.
 - Never change approved argv or add checks to reach green. Exit codes and test counts prove execution, not acceptance, SIT or deployment.
 - Retry once: rerun a failed check only when setup failed before any test ran. A second failure is real and returns to implement with its output.
 - A check that also fails on the baseline is recorded as pre-existing, with its evidence, and does not return to implement. Record before and after capture scope honestly.
