@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import json
+import os
 from pathlib import Path
 import shutil
 import subprocess
@@ -28,6 +29,8 @@ def read_pr(organization: str, pr_id: int) -> object:
         [executable, 'repos', 'pr', 'show', '--organization', organization,
          '--id', str(pr_id), '--output', 'json', '--only-show-errors'],
         capture_output=True, text=True, encoding='utf-8',
+        # az is Python: pin its pipe output to UTF-8 so Thai survives any Windows code page.
+        env={**os.environ, 'PYTHONIOENCODING': 'utf-8'},
     )
     if result.returncode != 0:
         raise RuntimeError('Azure CLI could not read the PR; check sign-in and access')
