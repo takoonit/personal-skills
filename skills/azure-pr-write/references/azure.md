@@ -12,3 +12,17 @@ Documentation checked 2026-10-16. Recheck current official documentation when pl
 - PR images: the Azure DevOps MCP has no PR-attachment tool. Upload each capture with `POST .../git/repositories/{repo}/pullRequests/{id}/attachments/{fileName}?api-version=7.1` (`Content-Type: application/octet-stream`, raw bytes), embed the returned `url` in the description, then read the description back and confirm every image URL resolves. A filename placeholder such as `(screenshot: after-save)` is not an attached image. The REST upload is documented but untested here; if it fails, a signed-in browser `fetch` to the same endpoint is the fallback, not asking the user to attach by hand.
 
 Skills enforce agent behavior only. Merge blocking requires separately configured branch policies/status checks or build validation. A validator must fetch the current full PR description rather than rely on a truncated list response, reject placeholder-only sections, and honor documented small-change exceptions. Description-only edits need a revalidation path; do not assume commit-triggered builds cover them.
+
+## Exact description publication
+
+Read the latest user-edited description before revising it. Keep the approved UTF-8 file and its approval-time SHA-256 as the publication input. Local evidence paths such as `C:/...` are not accessible evidence links for Azure reviewers; use a reviewer-accessible artifact or state the evidence scope without a link.
+
+On Windows, passing a multiline description through `az.cmd repos pr create --description` truncated the saved text to its first line in a verified run. Send the description as a JSON request body through an already authenticated API route. For an update, PATCH only `description` and preserve the other PR fields. The `az devops invoke` lookup for `git/pullRequests` also selected a GET-only route in that run; use the repository-specific PR route rather than retrying the same lookup.
+
+Verify the saved text with the read-only helper:
+
+```text
+python scripts/verify_pr_description.py --organization https://dev.azure.com/ORG --pr-id ID --description-file PATH --approved-sha256 HASH
+```
+
+Run from this skill's directory or use the helper's full path. It performs a fresh PR read and compares the exact text, including Thai characters and line breaks. It checks the local file against the supplied approval hash first. It makes no writes and prints no description or authentication values.

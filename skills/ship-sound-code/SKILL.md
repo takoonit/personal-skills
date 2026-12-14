@@ -17,7 +17,7 @@ Companion skills are optional. Use a named hand-off only when that skill is avai
 
 Use an existing delivery brief from `$shape-system-work` or the user's concrete request as the product decision: preserve its outcome, scope, invariants, constraints, acceptance evidence, and open decisions. Do not require a separate brief or reopen settled choices without new evidence.
 
-Infer the repository target and acceptance outcome from the request and available workspace evidence. Ask a focused question only if a material ambiguity remains. Route unresolved product/architecture choices to `$shape-system-work` when available; missing routine details alone do not need that workflow. If discovery changes the agreed outcome, major boundary or commercial trade-off, pause only the affected work and present a concise decision.
+Infer the repository, outcome, invariants, required evidence and authorized actions from the conversation. Ask only for a missing decision that changes the work. Unit-test evidence proves the tested logic; a claim about a saved record requires observing the requested save and reading the stored result. Route unresolved product/architecture choices to `$shape-system-work` when available. Pause only the affected work if discovery changes the agreed outcome or a material trade-off.
 
 For a standards/setup request, first inspect the supplied repository and goal. Derive routine tooling and documentation choices from that evidence; do not require an architecture workshop or a chosen architecture label. Ask only about material gaps. A user-approved plan already authorises its scoped implementation; do not ask for the same decision again.
 
@@ -30,6 +30,8 @@ Let framework, platform, security, data, or testing skills own their specific me
 Read repository instructions, relevant scripts/configuration, the nearest implementation, and tests. Trace caller/UI, validation, domain rule, persistence/external effect, and response. State acceptance criteria, invariants, meaningful failure behaviour, and out-of-scope work. Follow local conventions unless they cause a concrete defect, security risk, or recurring cost.
 
 Read existing `CODEBASE.md`, `CODE-GUARDRAILS.md`, CONTRIBUTING guidance and relevant ADRs when present. For UI work, also inherit DESIGN.md and its guardrails; keep visual and engineering authorities distinct. Identify canonical rules, implementation drift and unknowns rather than treating every existing pattern as intentional.
+
+Establish the relevant check baseline before the first code edit. Separate new diagnostics from existing ones by running the same check on the baseline; changed line numbers alone miss violations caused on adjacent unchanged lines. Record unrelated debt locally when requested and preserve the user's publication gates. A failing baseline does not silently become a passing gate.
 
 ## Establish standards when the task calls for them
 
@@ -76,6 +78,10 @@ Choose tests by the failure being prevented: unit tests for calculations and rul
 Report only material feedback as: **finding → evidence → impact → route/owner → required action → closure proof**. Route vague or contradictory intent to `$doakes`, unsettled product/system choices to `$shape-system-work`, and independent proof gaps to `$lundy`. Close a code finding only when the scoped change and its focused verification satisfy the stated invariant or acceptance outcome.
 
 ## Verify and hand over
+
+Finish edits before starting their checks. Run mutation checks in an isolated copy. For results reused across edits or handoffs, record the command, relevant source/configuration/dependency inputs and their hashes with the output. Reuse a result only while those inputs and the requested verification scope still match. A prose-only edit does not require rerunning unchanged application tests.
+
+Combine overlapping review skills into one set of confirmed findings, while preserving any required independent reviews. After a fix, recheck the finding and affected behavior; restart the wider review only when the correction changes its scope.
 
 Add focused tests when warranted by changed behaviour or risk: happy path, key invariant, and likely boundary/failure. Do not add tests for low-impact reversible edits or merely mirror the implementation. Test wiring when wiring is the risk. For UI, verify the primary journey and relevant states; for contracts, verify types, normal local use, and actionable failures. Run the established relevant format, type/static-analysis, lint, boundary, build and test commands; report what passed, failed or remains unverified. Do not expand testing after adequate evidence unless a required gate or concrete unresolved risk warrants it.
 

@@ -12,6 +12,8 @@ plugins:
   - ../../../skills/laws-of-ux
   - ../../../skills/ship-sound-code
   - ../../../skills/clear-tactful-writing
+  - ../../../skills/ticket-report
+  - ../../../skills/thai-ticket-summary
 tags: [design-guide, files, pinned-style]
 max_turns: 30
 timeout_seconds: 600

@@ -32,7 +32,9 @@
         "./skills/intentional-design",
         "./skills/laws-of-ux",
         "./skills/ship-sound-code",
-        "./skills/clear-tactful-writing"
+        "./skills/clear-tactful-writing",
+        "./skills/ticket-report",
+        "./skills/thai-ticket-summary"
       ]
     },
     {
@@ -61,6 +63,7 @@
         "./skills/work-item-publish",
         "./skills/work-item-approved-action",
         "./skills/work-item-promote",
+        "./skills/qa-progress-report",
         "./skills/work-item-report",
         "./skills/work-item-start-safety",
         "./skills/proof-of-work",
