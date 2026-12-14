@@ -12,6 +12,8 @@ plugins:
   - ../../../skills/laws-of-ux
   - ../../../skills/ship-sound-code
   - ../../../skills/clear-tactful-writing
+  - ../../../skills/ticket-report
+  - ../../../skills/thai-ticket-summary
 tags: [boat-mode, ux]
 max_turns: 12
 allowed_tools: [Read, Glob, Grep, Skill, TaskCreate, TaskUpdate]

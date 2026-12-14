@@ -102,6 +102,8 @@ In Claude Code the plugin adds the `boat:` prefix. Inside skill files, cross-ref
 | --- | --- | --- |
 | [`ship-sound-code`](skills/ship-sound-code/SKILL.md) | Implementation and engineering standards | A defined change needs proportionate implementation and verification, or a repository needs coding standards, concise guardrails and executable quality gates. Audit requests stay read-only unless fixes are authorised. |
 | [`clear-tactful-writing`](skills/clear-tactful-writing/SKILL.md) | Communication | Facts, decisions, requests, or difficult messages need concise Thai or English wording with appropriate tact. |
+| [`ticket-report`](skills/ticket-report/SKILL.md) | Defect reporting | Available findings need a detailed investigation report, a concise problem-and-solution summary, or both with consistent evidence and status. Invoke `/boat:ticket-report detailed`, `/boat:ticket-report concise`, or `/boat:ticket-report both`. |
+| [`thai-ticket-summary`](skills/thai-ticket-summary/SKILL.md) | Thai defect summary | Supplied findings need a ready-to-paste Thai summary using Found, Problem, Cause, and Solution. Invoke `/boat:thai-ticket-summary`. |
 
 ### Work Item delivery (installed by the setup wizard)
 
@@ -120,6 +122,7 @@ In Claude Code the plugin adds the `boat:` prefix. Inside skill files, cross-ref
 | [`work-item-start-safety`](skills/work-item-start-safety/SKILL.md) | Check readiness, realistic estimates and the writer and workspace guards. |
 | [`proof-of-work`](skills/proof-of-work/SKILL.md) | Plan human-reproducible verification and gather PR evidence. |
 | [`work-item-promote`](skills/work-item-promote/SKILL.md) | Take a merged fix to the next environment and tell QA. |
+| [`qa-progress-report`](skills/qa-progress-report/SKILL.md) | Draft or validate the QA progress RTM HTML table (Teams-ready / WI discussion). |
 | [`reflect`](skills/reflect/SKILL.md) | Mine past sessions for corrections and route them into skill edits (`/work-item:reflect`). |
 
 ### Azure DevOps documentation (installed by the setup wizard)
