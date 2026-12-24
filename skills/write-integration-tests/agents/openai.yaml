@@ -1,0 +1,3 @@
+interface:
+  display_name: "Write Integration Tests"
+  short_description: "Prove behavior across real component boundaries"

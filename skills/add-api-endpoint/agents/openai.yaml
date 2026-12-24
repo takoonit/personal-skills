@@ -1,0 +1,3 @@
+interface:
+  display_name: "Add an API Endpoint"
+  short_description: "Wire an HTTP route to an existing operation"

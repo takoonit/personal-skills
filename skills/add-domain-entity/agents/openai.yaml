@@ -1,0 +1,3 @@
+interface:
+  display_name: "Add a Domain Entity"
+  short_description: "Model identity, valid transitions and persistence"

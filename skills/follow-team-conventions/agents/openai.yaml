@@ -1,0 +1,3 @@
+interface:
+  display_name: "Follow Team Conventions"
+  short_description: "Match a change to the owning module’s conventions"
