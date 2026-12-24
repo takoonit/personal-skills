@@ -32,6 +32,11 @@
         "./skills/intentional-design",
         "./skills/laws-of-ux",
         "./skills/ship-sound-code",
+        "./skills/create-vertical-slice",
+        "./skills/add-api-endpoint",
+        "./skills/add-domain-entity",
+        "./skills/write-integration-tests",
+        "./skills/follow-team-conventions",
         "./skills/clear-tactful-writing",
         "./skills/ticket-report",
         "./skills/thai-ticket-summary"

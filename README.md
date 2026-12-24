@@ -96,6 +96,18 @@ In Claude Code the plugin adds the `boat:` prefix. Inside skill files, cross-ref
 | [`intentional-design`](skills/intentional-design/SKILL.md) | Interaction designer | A product flow needs clear task paths, purposeful interactions, behaviour-aware feedback, or honest choices. |
 | [`laws-of-ux`](skills/laws-of-ux/SKILL.md) | Behavioural UX diagnostician & auditor | Use Diagnostic mode when behaviour could materially change a design decision. Use Audit mode to inspect a rendered UI or journey, surface up to five candidate laws tied to distinct hotspots, and reduce them to the 1–3 highest-value UX changes. The skill may also conclude that no law applies or evidence is insufficient. |
 
+### Engineering tasks
+
+Choose the skill that matches the main task. Each works independently and uses the target project's own tools and conventions.
+
+| Skill | Example request |
+| --- | --- |
+| [`create-vertical-slice`](skills/create-vertical-slice/SKILL.md) | Let project owners archive a project and verify it leaves the active list. |
+| [`add-api-endpoint`](skills/add-api-endpoint/SKILL.md) | Expose the existing project lookup at `GET /projects/{id}` with the usual access checks. |
+| [`add-domain-entity`](skills/add-domain-entity/SKILL.md) | Add an order line whose number must be unique within its order. |
+| [`write-integration-tests`](skills/write-integration-tests/SKILL.md) | Prove that an accepted order survives a fresh database connection. |
+| [`follow-team-conventions`](skills/follow-team-conventions/SKILL.md) | Update this parser to match the import module’s error handling and test style. |
+
 ### Build and communicate
 
 | Skill | Role | Use it when... |
@@ -183,10 +195,10 @@ evals/<skill>/<case>/
   setup.sh, fixture/ # copied into the empty workspace before the run
 ```
 
-Run from the repository root. Cases list the twelve plugin skill folders under `plugins:`, because `claude plugin eval` loads plugins per case and this repository root is not itself a plugin. `validate_skills.py` fails when a case's list drifts from `.claude-plugin/marketplace.json` or a plugin skill has no case.
+Run from the repository root. Cases list all skill folders in the `boat` plugin under `plugins:`, because `claude plugin eval` loads plugins per case and this repository root is not itself a plugin. `validate_skills.py` fails when a case's list drifts from `.claude-plugin/marketplace.json` or a plugin skill has no case.
 
 ```sh
-# Everything: 60 cases, 3 runs per arm
+# All cases, 3 runs per arm
 claude plugin eval . --scaffold --trust-plugin --allow-tools Write Edit Bash --judge-model sonnet --max-cost-usd 40
 
 # One skill

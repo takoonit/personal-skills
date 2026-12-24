@@ -39,6 +39,7 @@ Pick the playbook that fits, load the skill each step names, and prove the resul
 ### Build: a feature, refactor, or change to types or a data model
 
 1. Load `$ship-sound-code`. Name the data shape and the acceptance outcome before writing code.
+   When the task matches a specialist, load it for that part of the change. Use `$create-vertical-slice` for a whole use case, `$add-api-endpoint` for a route, `$add-domain-entity` for an entity, `$write-integration-tests` for integration coverage or `$follow-team-conventions` for an explicit request to match local practice. Reuse the same plan and checks.
 2. For a visual or UX change, also load `$design-guide`. Add `$intentional-design` for flow, state and feedback, and `$laws-of-ux` when user behaviour is the open question.
 3. Use `$tdd` for behavior changes with a practical test. Make the smallest complete change and run the repository's own checks.
 4. Run `$dextor` on the diff when it added files, dependencies or abstractions.
